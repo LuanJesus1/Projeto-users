@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="Favicon/favicon_io/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <main class="container" id="container">
+        
+        <main class="container-city active" id="container-city">
+                <div class="div-show" id="div-show">
+                    <h1>Seja parte da Users.<br>Faz o login!</h1>
+                    <h3>Não tem login?<br>Não tem problema, se registra aqui.</h3>
+                    <button class="registrar" id="registrar">Registrar</button>
+                    <img src="imagens/undraw_date-night_x6ro.svg" alt="cidade">
+                </div>
+                <div class="div-work" id="div-work">
+                    <h2>login</h2>
+                    <label for="Usuário">Usuário</label>
+                    <input type="email" placeholder="E-mail">
+                    <label for="Senha">Senha</label>
+                    <input type="password" placeholder="Senha">
+                    <button id="btnLogin">Login</button>  
+                </div>
+            
+                <div class="mensagem-login" id="mensagemLogin">
+                <div class="login-box">
+                    <h2>Bem-vindo ao Users!</h2>
+                    <p>Você entrou com sucesso 🚀</p>
+                    <button id="btnOk">OK</button>
+                </div>
+                </div>
+
+                <div class="mensagem-erro" id="mensagemErro">
+                    <div class="erro-box">
+                        <h2>Erro!</h2>
+                        <p>Por favor, preencha todos os campos.</p>
+                        <button id="btnOkErro">OK</button>
+                    </div>
+                </div>
+
+
+        </main>
+
+        <main class="container-florest" id="container-florest">
+                <div class="part-show" id="part-show">
+                    <h1>Novo por aqui?<br>Registra aqui!</h1>
+                    <h3>Já tem registro?<br>Faz o login aqui.</h3>
+                    <button class="login" id="login">Fazer login</button>
+                    <img src="imagens/undraw_moonlight_ctir.svg" alt="">
+                </div>
+                <div class="part-work" id="part-work">
+                    <h2>Registro</h2>
+                    <label for="Nome">Nome</label>
+                    <input type="text" placeholder="Nome completo">
+                    <label for="Usuário">Usuário</label>
+                    <input type="email" placeholder="E-mail">
+                    <label for="Senha">Senha</label>
+                    <input type="password" placeholder="Senha">
+                    <button id="btnRegistrar">Registrar</button>
+                </div>
+
+                <div class="mensagem-registro" id="mensagemRegistro">
+                <div class="registro-box">
+                    <h2>Conta criada!</h2>
+                    <p>Seu registro foi realizado com sucesso 🎉 <br>
+                        Volte a tela de login!
+                    </p>
+                    <button id="btnOkRegistro">OK</button>
+                </div>
+                </div>
+
+                <div class="mensagem-erro-registro" id="mensagemErroRegistro">
+                    <div class="erro-box-registro">
+                        <h2>Erro!</h2>
+                        <p>Por favor, preencha todos os campos.</p>
+                        <button id="btnOkErroRegistro">OK</button>
+                    </div>
+                </div>
+        </main>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

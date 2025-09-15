@@ -1,0 +1,506 @@
+@font-face {
+    font-family: 'Lexend';
+    src: url(Fonts/Lexend/Lexend-VariableFont_wght.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Titanone';
+    src: url(Fonts/Titan_One/TitanOne-Regular.ttf) format('truetype');
+}
+
+
+:root{
+    /* Cores cidade */
+    --cor01: #361973;
+    --cor02: #7162D9;
+    --cor03: #F2EDA0;
+    --cor04: #F2A649;
+    --cor05: #A63126;
+
+    /* Cores floresta */
+
+    --cor06: #020E26;
+    --cor07: #2E4559;
+    --cor08: #466273;
+    --cor09: #688EA6;
+    --cor10: #F2F2EB;
+
+    /* Fontes */
+
+    --font01: 'Lexend';
+    --font02: 'Titanone';  
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    font-family: var(--font01);
+}
+
+
+.container-city,
+.container-florest {
+    position: absolute;      
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em;
+
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-50px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+
+.container-city.active,
+.container-florest.active {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateX(0);
+    z-index: 10;
+}
+
+
+.container-city {
+    background-color: var(--cor01);
+}
+.container-florest {
+    background-color: var(--cor06);
+}
+
+
+.div-show,
+.part-show {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5em;
+    padding: 1em;
+}
+
+.div-show {
+    color: var(--cor04);
+    text-align: left;
+}
+
+.part-show {
+    color: var(--cor10);
+    text-align: right;
+    align-items: flex-end;
+}
+
+.div-show h1 {
+    font-size: 2.5em;
+    position: relative;
+    top: 1em;
+}
+
+.part-show h1 {
+    font-size: 2.5em;
+    position: relative;
+    top: 0.3em;
+    right: -10em;
+}
+
+.div-show h3 {
+    font-size: 1em;
+    position: relative;
+    top: 6em;
+}
+
+.part-show h3 {
+    font-size: 1em;
+    position: relative;
+    top: 4em;
+    right: -25em;
+}
+
+.div-show button {
+    padding: 0.7em 2em;
+    margin: 0 auto;
+    border-radius: 2em;
+    border: none;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: var(--font02);
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+    left: -26em;
+    top: 5em;
+}
+
+.part-show button {
+    padding: 0.7em 2em;
+    border-radius: 2em;
+    border: none;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: var(--font02);
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+    right: -28em;
+    top: 3em;
+}
+
+.div-show button {
+    background-color: var(--cor04);
+    color: var(--cor01);
+}
+
+.div-show button:hover {
+    background-color: var(--cor02);
+    color: var(--cor04);
+}
+
+.part-show button {
+    background-color: var(--cor09);
+    color: var(--cor06);
+}
+
+.part-show button:hover {
+    background-color: var(--cor08);
+    color: var(--cor10);
+}
+
+.div-show img {
+    width: 50%;
+    height: auto;
+    margin-top: 2em;
+    position: relative;
+    left: 10em;
+}
+
+.part-show img {
+    width: 80%;
+    height: auto;
+    margin-top: 2em;
+    position: relative;
+    right: -25em;
+}
+
+
+.div-work {
+    flex: 1;
+    max-width: 400px;
+    background-color: var(--cor03);
+    color: var(--cor01);
+    padding: 2em;
+    border-radius: 1.5em 0 1.5em 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    border: 2px solid var(--cor02);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    opacity: 95%;
+    margin: auto;
+}
+
+.part-work {
+    flex: 1;
+    max-width: 400px;
+    background-color: var(--cor07);
+    color: var(--cor10);
+    padding: 2em;
+    border-radius: 0 1.5em 0 1.5em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    border: 2px solid var(--cor08);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    opacity: 95%;
+    margin: auto;
+    position: relative;
+    right: 53em;
+}
+
+.part-work {
+    background-color: var(--cor10);
+    color: var(--cor06);
+    border: 2px solid var(--cor09);
+}
+
+.div-work h2,
+.part-work h2 {
+    font-size: 1.8em;
+    text-align: center;
+}
+
+.div-work label,
+.part-work label {
+    font-size: 1em;
+}
+
+.div-work input,
+.part-work input {
+    padding: 0.7em;
+    border-radius: 1em;
+    font-size: 1em;
+    outline: none;
+    font-family: var(--font01);
+}
+
+.div-work input {
+    border: 2px solid var(--cor02);
+}
+.div-work input:focus {
+    border: 2px solid var(--cor04);
+    box-shadow: 0 0 5px var(--cor04);
+}
+
+.part-work input {
+    border: 2px solid var(--cor09);
+}
+.part-work input:focus {
+    border: 2px solid var(--cor10);
+    box-shadow: 0 0 5px var(--cor09);
+}
+
+.div-work button,
+.part-work button {
+    width: 50%;
+    padding: 0.7em;
+    border: none;
+    border-radius: 2em;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: var(--font02);
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+    margin: 0 auto;
+}
+
+.div-work button {
+    background-color: var(--cor04);
+    color: var(--cor01);
+}
+.div-work button:hover {
+    background-color: var(--cor02);
+    color: var(--cor04);
+}
+
+.part-work button {
+    background-color: var(--cor09);
+    color: var(--cor06);
+}
+.part-work button:hover {
+    background-color: var(--cor08);
+    color: var(--cor10);
+}
+
+
+/* Mensagens de login e registro */
+
+.mensagem-login {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  z-index: 100;
+}
+
+
+.mensagem-login.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.login-box {
+  background: #fff;
+  color: #333;
+  padding: 2em;
+  border-radius: 1em;
+  text-align: center;
+  max-width: 300px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+  margin-bottom: 0.5em;
+}
+
+.login-box button {
+  margin-top: 1.5em;
+  padding: 0.6em 1.5em;
+  border: none;
+  border-radius: 1em;
+  background: var(--cor04);
+  color: var(--cor01);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: var(--cor02);
+  color: var(--cor04);
+}
+
+
+.mensagem-registro {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  z-index: 100;
+}
+
+
+.mensagem-registro.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+
+.registro-box {
+  background: #fff;
+  color: #333;
+  padding: 2em;
+  border-radius: 1em;
+  text-align: center;
+  max-width: 300px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.registro-box h2 {
+  margin-bottom: 0.5em;
+}
+
+.registro-box button {
+  margin-top: 1.5em;
+  padding: 0.6em 1.5em;
+  border: none;
+  border-radius: 1em;
+  background: var(--cor06);
+  color: var(--cor10);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.registro-box button:hover {
+  background: var(--cor10);
+  color: var(--cor06);
+}
+
+/* Mensagem de erro */
+
+
+.mensagem-erro {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  opacity:0;
+  pointer-events:none;
+  transition:0.4s ease;
+  z-index:100;
+}
+
+.mensagem-erro.active {
+  opacity:1;
+  pointer-events: all;
+}
+
+.erro-box {
+  background:#fff;
+  color:#333;
+  padding:2em;
+  border-radius:1em;
+  text-align:center;
+  max-width:300px;
+  box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.erro-box button {
+  margin-top:1.5em;
+  padding:0.6em 1.5em;
+  border:none;
+  border-radius:1em;
+  background: var(--cor04);
+  color: var(--cor01);
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.erro-box button:hover {
+  background: var(--cor02);
+  color: var(--cor04);
+}
+
+/* Mensagem de erro registro */
+
+.mensagem-erro-registro {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  opacity:0;
+  pointer-events:none;
+  transition:0.4s ease;
+  z-index:100;
+}
+
+.mensagem-erro-registro.active {
+  opacity:1;
+  pointer-events: all;
+}
+
+.erro-box-registro {
+  background:#fff;
+  color:#333;
+  padding:2em;
+  border-radius:1em;
+  text-align:center;
+  max-width:300px;
+  box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.erro-box-registro button {
+  margin-top:1.5em;
+  padding:0.6em 1.5em;
+  border:none;
+  border-radius:1em;
+  background: var(--cor06);
+  color: var(--cor10);
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.erro-box-registro button:hover {
+  background: var(--cor10);
+  color: var(--cor06);
+}
+
